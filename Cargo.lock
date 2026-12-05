@@ -22,9 +22,9 @@ checksum = "30232d28314c40fd368df90e801a11f8fee1125ca3daf45e56a8fd817893431c"
 
 [[package]]
 name = "bitsy-script"
-version = "0.3.0"
+version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4caaa348974777c2f90a506faf3a9d6e7bb7e969a67eb64fa77d658e396acbff"
+checksum = "5605446997d5f9036eeca89133cc32f00446442d6ebb4f3aa11c2b1078178234"
 dependencies = [
  "hashbrown",
 ]
@@ -37,7 +37,7 @@ checksum = "00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826"
 
 [[package]]
 name = "firefly-bitsy"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "bitsy-file",
  "bitsy-script",

@@ -227,6 +227,10 @@ fn draw_dialog(state: &mut State) {
         let size = ff::Size::new(ff::WIDTH, 32);
         let style = ff::Style::solid(COLOR_DIALOG_BOX);
         ff::draw_rect(point, size, style);
+        if !center {
+            let style = ff::LineStyle::new(COLOR_DIALOG_TEXT, 1);
+            ff::draw_line(point, ff::Point::new(ff::WIDTH, y), style)
+        }
     }
 
     // Cycle the RGB representation of the color representing the rainbow text.

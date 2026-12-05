@@ -118,7 +118,10 @@ pub fn load_state() {
         buttons: ff::Buttons::default(),
         dialog: Dialog::default(),
         tiles: Vec::new(),
-        script_state: bitsy_script::State::default(),
+        script_state: bitsy_script::State {
+            seed: ff::get_random(),
+            ..Default::default()
+        },
     };
     set_state(state);
 }
